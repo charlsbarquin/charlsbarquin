@@ -1,3 +1,4 @@
+```markdown
 <div align="center">
 
 # Charls Emil Barquin
@@ -21,7 +22,7 @@
 
 - [About](#about)
 - [At a glance](#at-a-glance)
-- [What I’m building](#what-im-building)
+- [What I'm building](#what-im-building)
 - [Principles](#principles)
 - [Learning focus](#learning-focus)
 - [Collaboration & contact](#collaboration--contact)
@@ -34,7 +35,7 @@
 
 ## About
 
-I’m an **Information Systems** student who builds **web systems end to end**: data modeling, APIs, authentication and domain rules, and responsive interfaces. I aim for software that is **easy to reason about**—predictable state, explicit boundaries, and schemas that match how the business actually works.
+I'm an **Information Systems** student who builds **web systems end to end**: data modeling, APIs, authentication and domain rules, and responsive interfaces. I aim for software that is **easy to reason about**: predictable state, explicit boundaries, and schemas that match how the business actually works.
 
 **What drives me:** turning messy real-world requirements into **working software**, then tightening it with testing, debugging, and performance checks. I prefer small, verifiable steps over speculative complexity.
 
@@ -51,40 +52,40 @@ I’m an **Information Systems** student who builds **web systems end to end**: 
 
 ---
 
-## What I’m building
+## What I'm building
 
 | | |
 | :--- | :--- |
 | **Product direction** | A **MERN** application built around **realistic use cases**, with **integrated persistence** and features that reflect how people actually use the system |
-| **Engineering goals** | Stable **data modeling**, predictable **API contracts**, and **client state** that scales as features grow—not a growing pile of one-off fixes |
-| **Quality bar** | Sensible validation, error handling that helps users, and performance awareness before “clever” abstractions |
+| **Engineering goals** | Stable **data modeling**, predictable **API contracts**, and **client state** that scales as features grow, not a growing pile of one-off fixes |
+| **Quality bar** | Sensible validation, error handling that helps users, and performance awareness before "clever" abstractions |
 
 ---
 
 ## Principles
 
-- **Clarity over cleverness** — readable code paths, obvious naming, and boundaries that match the domain  
-- **Data first** — get the model and constraints right; the UI gets easier when the backend tells the truth  
-- **Iterate with evidence** — measure, reproduce, fix; avoid rewriting without a reason  
-- **Collaborate openly** — share trade-offs early, keep commits and PRs review-friendly  
+- **Clarity over cleverness** — readable code paths, obvious naming, and boundaries that match the domain
+- **Data first** — get the model and constraints right; the UI gets easier when the backend tells the truth
+- **Iterate with evidence** — measure, reproduce, fix; avoid rewriting without a reason
+- **Collaborate openly** — share trade-offs early, keep commits and PRs review-friendly
 
 ---
 
 ## Learning focus
 
-| Area | What I’m leveling up |
+| Area | What I'm leveling up |
 | :--- | :--- |
 | **TypeScript** | Safer interfaces across the stack, fewer runtime surprises in larger codebases |
 | **GraphQL** | Flexible querying and schema design where clients need tailored data |
 | **System design** | Scalability patterns, service boundaries, reliability, and performance trade-offs |
 
-**Ask me about:** React, Node.js, MongoDB, SQL-backed features, and full-stack delivery.
+**Ask me about:** React, Node.js, MongoDB, SQL-backed features, Kotlin, Android development, and full-stack delivery.
 
 ---
 
 ## Collaboration & contact
 
-I’m open to **web-based systems**, **course-related projects with a defined outcome**, and **small open-source tools** with a clear scope. I also appreciate guidance on **scalable architecture**, **backend design**, and **performance optimization** when projects start to grow.
+I'm open to **web-based systems**, **course-related projects with a defined outcome**, and **small open-source tools** with a clear scope. I also appreciate guidance on **scalable architecture**, **backend design**, and **performance optimization** when projects start to grow.
 
 **Email:** [cecb2023-3381-92168@bicol-u.edu.ph](mailto:cecb2023-3381-92168@bicol-u.edu.ph)
 
@@ -101,13 +102,16 @@ I’m open to **web-based systems**, **course-related projects with a defined ou
 ## Tech stack
 
 **Languages & runtime**  
-<img src="https://skillicons.dev/icons?i=js,ts,cpp,php,nodejs" alt="Languages and runtime" />
+<img src="https://skillicons.dev/icons?i=js,ts,cpp,php,kotlin,nodejs" alt="Languages and runtime" />
 
 **Frontend**  
 <img src="https://skillicons.dev/icons?i=react,bootstrap,tailwind,html,css" alt="Frontend" />
 
 **Backend & APIs**  
 <img src="https://skillicons.dev/icons?i=laravel,postman" alt="Backend and APIs" />
+
+**Android Development**  
+<img src="https://skillicons.dev/icons?i=androidstudio,gradle" alt="Android Studio and Gradle" />
 
 **Data**  
 <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres" alt="MongoDB, MySQL, PostgreSQL" />
@@ -137,10 +141,11 @@ I’m open to **web-based systems**, **course-related projects with a defined ou
 
 <div align="center">
 
-<sub>Thanks for stopping by — feel free to open an issue or reach out if a project aligns.</sub>
+<sub>Thanks for stopping by. Feel free to open an issue or reach out if a project aligns.</sub>
 
 <br />
 
-<sub>README · April 2026</sub>
+<sub>README · December 2026</sub>
 
 </div>
+```
